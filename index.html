@@ -1,212 +1,435 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Telmo Alves</title>
+
+    <title>Telmo Alves | Web Developer</title>
+
+    <meta name="description" content="Portfólio de Telmo Alves - Web Developer & FiveM Developer">
+
+    <meta property="og:title" content="Telmo Alves Portfolio">
+    <meta property="og:description" content="Web Developer & FiveM Developer">
+    <meta property="og:image" content="./img/profile.jpg">
+
+    <meta name="theme-color" content="#0f172a">
 
     <!-- FAVICON -->
-    <link rel='shortcut icon' type='image/x-icon' href='img/logo.ico'>
+    <link rel="shortcut icon" type="image/x-icon" href="img/logo.ico">
+
+    <!-- GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.12.0-2/css/all.min.css">
+
+    <!-- MFIZZ -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-mfizz/2.4.1/font-mfizz.min.css">
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 
     <!-- CSS -->
     <link rel="stylesheet" href="./css/main.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.12.0-2/css/all.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-mfizz/2.4.1/font-mfizz.min.css">
 </head>
+
 <body>
+
+    <!-- HEADER -->
     <header>
+
+        <!-- MENU -->
         <div class="menu-toggler">
             <div class="bar half start"></div>
             <div class="bar"></div>
             <div class="bar half end"></div>
         </div>
+
+        <!-- NAVBAR -->
         <nav class="top-nav">
             <ul class="nav-list">
+
                 <li>
-                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="#home" class="nav-link">Início</a>
                 </li>
+
                 <li>
-                    <a href="#about" class="nav-link">About</a>
+                    <a href="#about" class="nav-link">Sobre</a>
                 </li>
+
                 <li>
-                    <a href="#skill" class="nav-link">Skills</a>
+                    <a href="#skills" class="nav-link">Skills</a>
                 </li>
+
                 <li>
-                    <a href="#portfolio" class="nav-link">Portfolio</a>
+                    <a href="#portfolio" class="nav-link">Projetos</a>
                 </li>
-                <!-- <li>
-                    <a href="#experience" class="nav-list">Experience</a>
-                </li> -->
+
+                <li>
+                    <a href="#contact" class="nav-link">Contacto</a>
+                </li>
+
             </ul>
         </nav>
-        <div class="landing-text">
+
+        <!-- HERO -->
+        <div class="landing-text" id="home">
+
             <h1>Telmo Alves</h1>
-            <h6>Full Stack || Web Developer</h6>
+
+            <h3>Web Developer</h3>
+
+            <p>
+                Desenvolvimento de websites modernos, aplicações responsivas.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#portfolio" class="btn">
+                    Ver Projetos
+                </a>
+
+                <a href="./assets/CV_Telmo_Alves.pdf" class="btn btn-outline">
+                    Download CV
+                </a>
+            </div>
+
         </div>
+
     </header>
 
+    <!-- ABOUT -->
     <section class="about" id="about">
+
         <div class="container">
-            <div class="profile-img">
-                <img src="./img/profile.jpg" alt="Telmo Alves">
+
+            <div class="profile-img" data-aos="fade-right">
+                <img src="./img/profile.jpg" alt="Telmo Alves" loading="lazy">
             </div>
-            <div class="about-details">
+
+            <div class="about-details" data-aos="fade-left">
+
                 <div class="about-heading">
-                    <h1>About</h1>
-                    <h6>MySelf</h6>
+                    <h1>Sobre Mim</h1>
+                    <h6>Quem Sou</h6>
                 </div>
+
                 <p>
-                    Olá! Eu sou o Telmo Alves, sou recém-liciencidado em Informática, estou a integrar no mercado de trabalho.
-                    Sempre tive um gosto por tecnologia, também por programação web, devido à minha deficiencia integrei esta área porque poderia ajudar as pessoas melhorar o seu a dia a dia.<br>
-                    Os projetos serão partilhados aqui no portfólio.
+                    Olá! Sou Telmo Alves, desenvolvedor web e recém-licenciado em Informática.
+
+                    Tenho paixão por tecnologia, programação web e criação de soluções digitais que ajudam pessoas no
+                    dia a dia.
+
+                    Atualmente desenvolvo websites modernos, aplicações responsivas.
+
+                    Neste portfólio apresento alguns dos projetos que desenvolvi ao longo do meu percurso.
                 </p>
+
+                <!-- SOCIAL -->
                 <div class="social-media">
+
                     <ul class="nav-list">
+
                         <li>
                             <a href="https://www.facebook.com/telmo.alves95" target="_blank" class="icon-link">
                                 <i class="fab fa-facebook"></i>
                             </a>
                         </li>
+
                         <li>
-                            <a href="https://www.linkedin.com/in/telmo-valdez-alves/" target="_blank" class="icon-link">
+                            <a href="https://www.linkedin.com/in/telmovalves-dev/" target="_blank" class="icon-link">
                                 <i class="fab fa-linkedin"></i>
                             </a>
                         </li>
+
                         <li>
                             <a href="https://github.com/telmovalves" target="_blank" class="icon-link">
                                 <i class="fab fa-github"></i>
                             </a>
                         </li>
+
                     </ul>
+
                 </div>
+
             </div>
+
         </div>
+
     </section>
 
-    <section id="skill">
+    <!-- SKILLS -->
+    <section id="skills">
+
         <div class="container">
+
             <div class="section-heading">
-                <h1>My Skills</h1>
-                <h6>Where I feel most comfortable</h6>
+                <h1>Skills</h1>
+                <h6>Tecnologias que utilizo</h6>
             </div>
+
             <div class="my-skills">
-                <div class="skill">
+
+                <div class="skill" data-aos="zoom-in">
                     <div class="icon-container">
                         <i class="fab fa-html5"></i>
                     </div>
-                    <h1>Html</h1>
+
+                    <h1>HTML5</h1>
+                    <span>Avançado</span>
                 </div>
-                <div class="skill">
+
+                <div class="skill" data-aos="zoom-in">
                     <div class="icon-container">
                         <i class="fab fa-css3"></i>
                     </div>
-                    <h1>CSS</h1>
+
+                    <h1>CSS3</h1>
+                    <span>Avançado</span>
                 </div>
-                <div class="skill">
+
+                <div class="skill" data-aos="zoom-in">
                     <div class="icon-container">
                         <i class="fab fa-js"></i>
                     </div>
+
                     <h1>JavaScript</h1>
+                    <span>Intermédio</span>
                 </div>
-                <div class="skill">
+
+                <div class="skill" data-aos="zoom-in">
                     <div class="icon-container">
                         <i class="fab fa-php"></i>
                     </div>
+
                     <h1>PHP</h1>
+                    <span>Intermédio</span>
                 </div>
-                <div class="skill">
+
+                <div class="skill" data-aos="zoom-in">
                     <div class="icon-container">
                         <i class="icon-mysql"></i>
                     </div>
-                    <h1>MYSQL</h1>
+
+                    <h1>MySQL</h1>
+                    <span>Intermédio</span>
                 </div>
-                <div class="skill">
+
+                <div class="skill" data-aos="zoom-in">
                     <div class="icon-container">
                         <i class="fab fa-node-js"></i>
                     </div>
-                    <h1>Nodejs <br>(<bold>learn</bold>)</h1>
+
+                    <h1>Node.js</h1>
+                    <span>Learning</span>
                 </div>
-                <div class="skill">
+
+                <div class="skill" data-aos="zoom-in">
                     <div class="icon-container">
                         <i class="fab fa-laravel"></i>
                     </div>
-                    <h1>Laravel <br>(<bold>learn</bold>)</h1>
+
+                    <h1>Laravel</h1>
+                    <span>Learning</span>
                 </div>
-                <div class="skill">
+
+                <div class="skill" data-aos="zoom-in">
                     <div class="icon-container">
                         <i class="icon-mongodb"></i>
                     </div>
-                    <h1>MongoDB <br>(<bold>learn</bold>)</h1>
+
+                    <h1>MongoDB</h1>
+                    <span>Learning</span>
                 </div>
+
             </div>
+
         </div>
+
     </section>
 
+    <!-- PORTFOLIO -->
     <section class="portfolio" id="portfolio">
+
         <div class="container">
+
             <div class="section-heading">
-                <h1>Portfolio</h1>
-                <h6>View some of my recent work</h6>
+                <h1>Projetos</h1>
+                <h6>Alguns dos meus trabalhos recentes</h6>
             </div>
-            <div class="portfolio-item">
+
+            <!-- PROJECT 1 -->
+            <div class="portfolio-item" data-aos="fade-up">
+
                 <div class="portfolio-img has-margin-right">
-                    <img src="./img/treetransport.png" alt="TreeTransport">
+                    <img src="./img/treetransport.png" alt="TreeTransport" loading="lazy">
                 </div>
+
                 <div class="portfolio-description">
-                    <h1>Web Development</h1>
-                    <h6>TreeTransport Website</h6>
+
+                    <h1>TreeTransport</h1>
+
+                    <h6>Website de Transporte Público</h6>
+
                     <p>
-                        A importância este projeto seria evitar os atrasos dos passageiros para que qualquer que fosse o destino da viagem e também os passageiros 
-                        localizar os autocarros, comboios e metro que pretendessem apanhar em tempo real.
+                        Plataforma desenvolvida para facilitar a localização
+                        de transportes públicos em tempo real, ajudando passageiros
+                        a evitar atrasos e melhorar a experiência de viagem.
                     </p>
-                    <a class="portfolio-link" href="https://github.com/telmovalves/treeTransport" target="_blank">View details</a>
+
+                    <div class="tech-stack">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <div class="project-buttons">
+                        <a class="portfolio-link" href="https://github.com/telmovalves/treeTransport" target="_blank">
+                            GitHub
+                        </a>
+                    </div>
+
                 </div>
+
             </div>
-            <div class="portfolio-item">
+
+            <!-- PROJECT 2 -->
+            <div class="portfolio-item" data-aos="fade-up">
+
                 <div class="portfolio-description has-margin-right">
-                    <h1>Web Development</h1>
-                    <h6>ANSF Website</h6>
-                    <p>A ANSF/NSFA tem como objetivo organizar e regulamentar a atividade de observação, apreciação e avaliação da técnica desportiva.</p>
-                    <a class="portfolio-link" href="http://www.scoutersportugal.pt/" target="_blank">View details</a>
+
+                    <h1>ANSF Website</h1>
+
+                    <h6>Website Institucional</h6>
+
+                    <p>
+                        Desenvolvimento de website institucional
+                        para organização ligada à observação e avaliação
+                        da técnica desportiva.
+                    </p>
+
+                    <div class="tech-stack">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>PHP</span>
+                    </div>
+
+                    <div class="project-buttons">
+                        <a class="portfolio-link" href="http://www.scoutersportugal.pt/" target="_blank">
+                            Ver Projeto
+                        </a>
+                    </div>
+
                 </div>
+
                 <div class="portfolio-img">
-                    <img src="./img/ansf.png" alt="Associação nacional de scouters de futebol">
+                    <img src="./img/ansf.png" alt="ANSF" loading="lazy">
                 </div>
+
             </div>
-            <div class="portfolio-item">
+
+            <!-- PROJECT 3 -->
+            <div class="portfolio-item" data-aos="fade-up">
+
                 <div class="portfolio-img has-margin-right">
-                    <img src="./img/radar.png" alt="Radar">
+                    <img src="./img/radar.png" alt="Radar" loading="lazy">
                 </div>
+
                 <div class="portfolio-description">
-                    <h1>Web Development</h1>
-                    <h6>Radar Website</h6>
-                    <p>Visalizar quantos pontos tiram, conforme a velocidade andam</p>
-                    <a class="portfolio-link" href="https://telmovalves.github.io/radar" target="_blank">View details</a>
+
+                    <h1>Radar Website</h1>
+
+                    <h6>Simulador de Radar</h6>
+
+                    <p>
+                        Aplicação web desenvolvida para simular multas
+                        e perda de pontos conforme a velocidade do veículo.
+                    </p>
+
+                    <div class="tech-stack">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <div class="project-buttons">
+                        <a class="portfolio-link" href="https://telmovalves.github.io/radar" target="_blank">
+                            Ver Projeto
+                        </a>
+                    </div>
+
                 </div>
+
             </div>
-            <div class="portfolio-item">
-                <div class="portfolio-description has-margin-right">
-                    <h1>Web Development</h1>
-                    <h6>minhaVoz</h6>
-                    <p>Ajuda-me a conversar com as pessoas.</p>
-                    <a class="portfolio-link" href="https://github.com/telmovalves/minhaVoz" target="_blank">View details</a>
-                </div>
-                <div class="portfolio-img">
-                    <img src="./img/minhaVoz.png" style="height: 300px; width: 200px;" alt="MinhaVoz">
-                </div>
-            </div>
+
+
         </div>
+
     </section>
 
+    <!-- CONTACT -->
+    <section id="contact">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <h1>Contacto</h1>
+                <h6>Vamos trabalhar juntos</h6>
+            </div>
+
+            <div class="contact-info">
+
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>telmo.valdez.alves@gmail.com</span>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fab fa-github"></i>
+                    <span>github.com/telmovalves</span>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fab fa-linkedin"></i>
+                    <span>linkedin.com/in/telmovalves-dev</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
     <footer class="copyright">
+
         <div class="up" id="up">
             <i class="fas fa-chevron-up"></i>
         </div>
-        <p>&copy; 2020 Telmo Alves</p>
+
+        <p>
+            © 2026 Telmo Alves · Todos os direitos reservados
+        </p>
+
     </footer>
 
-    <!-- SCRIPT -->
+    <!-- JQUERY -->
     <script src="./js/jquery.js"></script>
+
+    <!-- AOS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- MAIN JS -->
     <script src="./js/main.js"></script>
+
+    <!-- INIT -->
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+    </script>
+
 </body>
+
 </html>
